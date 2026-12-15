@@ -41,7 +41,7 @@ src/
 🚀 Getting Started
 
 1. Clone the repositorybash
-git clone https://github.com/your-username/job-tracker.git
+git clone https://github.com/sahilkumar060/Job-Tracker.git
 cd job-tracker
 
 2. Install dependenciesbash
